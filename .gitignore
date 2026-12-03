@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated data and model artifacts
+datos/MNIST/
+datos/*.csv
+modelos/*.joblib
+modelos/*.pth
+resultados/*.csv
+resultados/*.png
